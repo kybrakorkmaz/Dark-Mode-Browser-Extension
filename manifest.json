@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "peak dark mode",
+  "version": "1.0",
+  "description": "basic dark mode for blog websites such as medium",
+  "icons": {
+    "16": "/icons/moon-16.png",
+    "32": "icons/moon-32.png",
+    "64": "icons/moon-64.png",
+    "128":"icons/moon-128.png"
+  },
+  "author": "Kübra Korkmaz",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "peak-dark-mode@kybrakorkmaz.com"
+    }
+  },
+  "permissions": ["activeTab","storage","scripting"],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-script.js"],
+      "css": ["content-script.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

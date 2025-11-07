@@ -1,0 +1,32 @@
+.dark-mode html,
+.dark-mode body,
+.dark-mode div,
+.dark-mode button,
+.dark-mode span,
+.dark-mode a,
+.dark-mode ul,
+.dark-mode li,
+.dark-mode input,
+.dark-mode textarea,
+.dark-mode header,
+.dark-mode footer,
+.dark-mode section,
+.dark-mode article,
+.dark-mode blockquote,
+.dark-mode figcaption,
+.dark-mode figure{
+    background-color: #2C3639 !important;
+    background: #2C3639 !important;
+    color:#A27B5C !important;
+    border-color: #DCD7C9 !important;
+}
+.dark-mode blockquote, .dark-mode figcaption, .dark-mode p{
+    color:#A27B5C !important;
+}
+.dark-mode h1, .dark-mode h2, .dark-mode h3, .dark-mode h4, .dark-mode h5, .dark-mode h6{
+    color: #DCD7C9 !important;
+}
+.dark-mode svg path{
+    stroke: #3F4E4F !important;
+    fill: #3F4E4F !important;
+}
